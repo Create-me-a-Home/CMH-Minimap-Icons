@@ -1,4 +1,4 @@
-// Test-only probe, never shipped (copied into the test profile by tools/minimap_icons/capture.py).
+// Test-only probe, never shipped (copied into the test profile by tools/capture.py).
 // 1) Lists every modded living entity type: renderer family, hitbox, resource packs that already define a Xaero icon.
 // 2) Then takes a Minecraft screenshot each time capture.py writes a new request to local/cmh_icons_request.json.
 let cmhT0 = 0, cmhHud = false, cmhListed = false, cmhSeq = -1, cmhAt = 0, cmhPending = null, cmhPoll = 0
