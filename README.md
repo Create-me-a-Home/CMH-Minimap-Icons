@@ -27,6 +27,10 @@ python test_gen_minimap_icons.py
 
 Look at the contact sheet before building: a creature that is cut off, empty or too small is left out and listed.
 
+## AI notice
+
+This project is developed with the help of AI coding assistants (Claude, Codex, Mistral). They help write and review the code, scripts, configuration and documentation, under Peyrlac's direction: Peyrlac decides what is made, tests it and validates every change before it is released. The design and the artistic direction are Peyrlac's. No image-generation AI is used: every icon is a capture of the creature made in game.
+
 ## License
 
 GNU GPL v3, see [LICENSE](LICENSE), with additional terms in [NOTICE](NOTICE): forks must keep the credit and a link to the original, be marked as modified, and never be presented as someone else's work. The creatures shown in the icons were designed by the authors of their mods; this license covers only the captures, their framing and the pack. Made by Peyrlac for the [Create Me a Home](https://modrinth.com/modpack/create-me-a-home) modpack.
