@@ -17,7 +17,7 @@ The pack is written to `build/cmh-minimap-icons-<version>.zip`. Copy it to the m
 
 ## Regenerating the icons
 
-`tools/capture.py` lists the modded living entities of the test profile and photographs each creature that has no icon, alone in front of a magenta wall. It uses the modpack's test tools: set `CMH_PACK_DIR` to the `CreateMeAHome` folder of the [pack repository](https://github.com/peyrlac/cmh-modpack), or keep its `CMH Modpack` checkout next to the folder that holds this repository.
+`tools/capture.py` lists the modded living entities of the test profile and photographs each creature that has no icon, alone in front of a magenta wall. It uses the modpack's test tools: set `CMH_PACK_DIR` to the `CreateMeAHome` folder of the [pack repository](https://github.com/Create-me-a-Home/cmh-modpack), or keep its `CMH Modpack` checkout next to the folder that holds this repository.
 
 ```
 python -I tools/capture.py [--limit N] [--only id,id]
