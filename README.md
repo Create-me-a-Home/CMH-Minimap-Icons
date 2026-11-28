@@ -29,7 +29,7 @@ Look at the contact sheet before building: a creature that is cut off, empty or 
 
 ## AI notice
 
-This project is developed with the help of AI coding assistants (Claude, Codex, Mistral). They help write and review the code, scripts, configuration and documentation, under Peyrlac's direction: Peyrlac decides what is made, tests it and validates every change before it is released. The design and the artistic direction are Peyrlac's. No image-generation AI is used: every icon is a capture of the creature made in game.
+AI assistants help with the automation of this project: build, release, test and maintenance scripts, and the checks run before each release. They work under Peyrlac's direction: Peyrlac decides what is made, tests it and validates every change before it is released. The design and the artistic direction are Peyrlac's. No image-generation AI is used: every icon is a capture of the creature made in game.
 
 ## License
 
