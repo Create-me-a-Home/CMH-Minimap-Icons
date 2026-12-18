@@ -69,10 +69,14 @@ jobs:
           existing=$(curl -fsS -H "Authorization: $MODRINTH_TOKEN" "$api/project/$MODRINTH_PROJECT_ID/version" \
             | jq --arg v "$VERSION" '[.[] | select(.version_number == $v)] | length')
           if [ "$existing" != "0" ]; then echo "Modrinth: $VERSION existe deja, ignore."; exit 0; fi
+          # Dependances de la version sur Modrinth (required, optional, incompatible, embedded) :
+          # 1bokaNcj = Xaero's Minimap
           data=$(jq -n --arg p "$MODRINTH_PROJECT_ID" --arg v "$VERSION" --arg t "$TYPE" --rawfile c release-notes.md '{
             project_id: $p, name: $v, version_number: $v, changelog: $c,
             game_versions: ["1.20.1"], loaders: ["minecraft"], version_type: $t, featured: true,
-            dependencies: [], file_parts: ["file"], primary_file: "file"}')
+            dependencies: [
+              {project_id: "1bokaNcj", dependency_type: "required"}
+            ], file_parts: ["file"], primary_file: "file"}')
           curl -fsS -X POST "$api/version" -H "Authorization: $MODRINTH_TOKEN" \
             -F "data=$data;type=application/json" -F "file=@$FILE;type=application/zip" \
             | jq '{id, version_number}'
