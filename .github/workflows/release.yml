@@ -77,6 +77,8 @@ jobs:
             dependencies: [
               {project_id: "1bokaNcj", dependency_type: "required"}
             ], file_parts: ["file"], primary_file: "file"}')
-          curl -fsS -X POST "$api/version" -H "Authorization: $MODRINTH_TOKEN" \
-            -F "data=$data;type=application/json" -F "file=@$FILE;type=application/zip" \
-            | jq '{id, version_number}'
+          # Pas -F "data=$data" : curl coupe une valeur de formulaire au premier ";", que le changelog peut contenir.
+          printf '%s' "$data" > data.json
+          curl -sS --fail-with-body -X POST "$api/version" -H "Authorization: $MODRINTH_TOKEN" \
+            -F "data=<data.json;type=application/json" -F "file=@$FILE;type=application/zip" \
+            | jq '{id, version_number, error, description}'
