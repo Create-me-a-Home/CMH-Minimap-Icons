@@ -1,0 +1,5 @@
+{
+  "dependencies": [
+    {"name": "Xaero's Minimap", "project_id": "1bokaNcj", "version_id": null, "dependency_type": "required"}
+  ]
+}
