@@ -1,4 +1,4 @@
-# CMH Minimap Icons
+# ![CMH Minimap Icons](docs/images/title.png)
 
 A resource pack for Minecraft 1.20.1 that gives an icon on Xaero's Minimap to the modded creatures of the Create Me a Home modpack that Xaero would otherwise draw as a dot (mostly GeckoLib creatures). Every icon is a capture of the creature made in game; no third-party icon or image is used.
 
