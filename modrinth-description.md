@@ -29,4 +29,4 @@ The pack includes 199 icons for creatures from these mods. Coverage is limited t
 - Supplementaries (1)
 - [Let's Do] Vinery (1)
 
-For additional creature icons, use this pack alongside [Icon Xaero's](https://modrinth.com/resourcepack/icon-xaeros). Create Me a Home also uses [Xaero's Naturalist Icons](https://modrinth.com/project/xaeros-naturalist-icons) for Naturalist creatures. These are separate resource packs and are not included here.
+For additional creature icons, use this pack alongside other icon packs for Xaero's Minimap, such as [Icon Xaero's](https://modrinth.com/resourcepack/icon-xaeros), or [Xaero's Naturalist Icons](https://modrinth.com/project/xaeros-naturalist-icons) for Naturalist creatures. These are separate resource packs and are not included here.
