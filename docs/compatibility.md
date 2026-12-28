@@ -4,7 +4,7 @@ The mods covered by each project named in the README's "Works well with" section
 
 ## Icon Xaero's
 
-[Icon Xaero's](https://modrinth.com/resourcepack/icon-xaeros). No creature of this pack is in it.
+**Icon Xaero's** ([Modrinth](https://modrinth.com/resourcepack/icon-xaeros)). No creature of this pack is in it.
 
 - Ad Astra
 - AdventureZ
@@ -143,7 +143,7 @@ The mods covered by each project named in the README's "Works well with" section
 
 ## Hellim's Xaero's Maps Mob Icons
 
-[Hellim's Xaero's Maps Mob Icons](https://modrinth.com/resourcepack/hellims-xaeros-maps-mob-icons). It also has icons for 11 creatures of this pack: Deeper and Darker's angler fish and sludge, eight Golem Overhaul golems and the ribbit. The pack higher in the resource pack list is shown.
+**Hellim's Xaero's Maps Mob Icons** ([Modrinth](https://modrinth.com/resourcepack/hellims-xaeros-maps-mob-icons)). It also has icons for 11 creatures of this pack: Deeper and Darker's angler fish and sludge, eight Golem Overhaul golems and the ribbit. The pack higher in the resource pack list is shown.
 
 - Ad Astra
 - Adventurez

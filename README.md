@@ -31,11 +31,11 @@ The pack includes 199 icons for creatures from these mods. Coverage is limited t
 
 ## Works well with
 
-- [Icon Xaero's](https://modrinth.com/resourcepack/icon-xaeros): for [The Aether](https://modrinth.com/mod/aether), [Friends&Foes (Fabric/Quilt)](https://modrinth.com/mod/friends-and-foes), [Deeper and Darker](https://modrinth.com/mod/deeperdarker), [\[Let's Do\] Meadow](https://modrinth.com/mod/lets-do-meadow) and [130 more](docs/compatibility.md#icon-xaeros), with icons for creatures this pack does not cover.
-- [Hellim's Xaero's Maps Mob Icons](https://modrinth.com/resourcepack/hellims-xaeros-maps-mob-icons): for [Golem Overhaul](https://modrinth.com/mod/golem-overhaul), [Deeper and Darker](https://modrinth.com/mod/deeperdarker), [Ribbits](https://modrinth.com/mod/ribbits), [Friends&Foes (Fabric/Quilt)](https://modrinth.com/mod/friends-and-foes) and [43 more](docs/compatibility.md#hellims-xaeros-maps-mob-icons).
-- [Xaero's Minimap Aether Icons](https://modrinth.com/resourcepack/xaeros-minimap-aether-icons): for [The Aether](https://modrinth.com/mod/aether).
-- [Xaero's Naturalist Icons](https://modrinth.com/resourcepack/xaeros-naturalist-icons): for [Naturalist](https://modrinth.com/mod/naturalist).
-- [Critters and Companions Xaero Icons](https://modrinth.com/resourcepack/critters-and-companions-xaero-icons): for [Critters and Companions](https://modrinth.com/mod/critters-and-companions).
+- **Icon Xaero's** ([Modrinth](https://modrinth.com/resourcepack/icon-xaeros)): for [The Aether](https://modrinth.com/mod/aether), [Friends&Foes (Fabric/Quilt)](https://modrinth.com/mod/friends-and-foes), [Deeper and Darker](https://modrinth.com/mod/deeperdarker), [\[Let's Do\] Meadow](https://modrinth.com/mod/lets-do-meadow) and [130 more](docs/compatibility.md#icon-xaeros), with icons for creatures this pack does not cover.
+- **Hellim's Xaero's Maps Mob Icons** ([Modrinth](https://modrinth.com/resourcepack/hellims-xaeros-maps-mob-icons)): for [Golem Overhaul](https://modrinth.com/mod/golem-overhaul), [Deeper and Darker](https://modrinth.com/mod/deeperdarker), [Ribbits](https://modrinth.com/mod/ribbits), [Friends&Foes (Fabric/Quilt)](https://modrinth.com/mod/friends-and-foes) and [43 more](docs/compatibility.md#hellims-xaeros-maps-mob-icons).
+- **Xaero's Minimap Aether Icons** ([Modrinth](https://modrinth.com/resourcepack/xaeros-minimap-aether-icons)): for [The Aether](https://modrinth.com/mod/aether).
+- **Xaero's Naturalist Icons** ([Modrinth](https://modrinth.com/resourcepack/xaeros-naturalist-icons)): for [Naturalist](https://modrinth.com/mod/naturalist).
+- **Critters and Companions Xaero Icons** ([Modrinth](https://modrinth.com/resourcepack/critters-and-companions-xaero-icons)): for [Critters and Companions](https://modrinth.com/mod/critters-and-companions).
 
 These are separate resource packs and are not included here. When two packs give an icon to the same creature, the one higher in the resource pack list is shown: move a pack above this one to use its icon.
 
