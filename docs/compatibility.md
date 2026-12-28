@@ -1,0 +1,194 @@
+# Works well with: full lists
+
+The mods covered by each project named in the README's "Works well with" section, as its Modrinth page listed them on 2026-12-28. That page is the reference: check it for the current list.
+
+## Icon Xaero's
+
+[Icon Xaero's](https://modrinth.com/resourcepack/icon-xaeros). No creature of this pack is in it.
+
+- Ad Astra
+- AdventureZ
+- Alex's Caves
+- Alex's Mobs
+- Ambient Additions
+- Aquamirae
+- aqupd
+- Ars Elemental
+- Ars Nouveau
+- artifacts
+- Autumnity
+- Arthropod Phobia Expansions + Horror Bosses / Arachnophobia
+- Better Animals Plus
+- BetterEnd
+- BetterNerther
+- Bewitchment
+- Biome Makeover
+- Blue Skies
+- Born in Chaos
+- Bosses of Mass Destruction
+- Bountiful Critters
+- capybara
+- Cave Dweller Reimagined
+- Chirpy's Wildlife
+- Cobblemon
+- coppergolem
+- Crabber's Delight
+- Cracker's Wither Storm Mod
+- creatures_from_the_jungle
+- creatures_from_the_lush_caves
+- Creatures From The Snow
+- Creeper Overhaul
+- Dark Waters
+- Deeper and Darker
+- Divinerpg
+- Duckling
+- earth
+- Earth2Java
+- earthmobsmod
+- Ecologics
+- Enderman Overhaul
+- Enemy Expansion
+- Epic Samurai's - Forge
+- EvilCraft
+- Exotic Birds
+- Feywild
+- Fish of Thieves
+- Forbidden and Arcanus
+- Friends&Foes
+- Frostiful
+- Galosphere
+- Gnumus Settlement
+- Goblins & Dungeons
+- Good Ending
+- Goodall
+- Gothic RPG
+- Hamsters
+- Hedgehog
+- Hybrid Aquatic
+- Ice and Fire
+- Illager Invasion
+- Infernal Expansion
+- Iron's Spells 'n Spellbooks
+- Knight Quest
+- Kobolds!
+- L_Ender 's Cataclysm)
+- Let's Do: Bakery
+- Let's Do: Beachparty
+- Let's Do: Candlelight
+- Let's Do: Meadow
+- Let's Do: Vinery
+- Llamarama
+- Lovely Snails
+- Mage Hand
+- Magma Monsters
+- Majrusz's Progressive Difficulty
+- MCA-reborn
+- MegaParrot
+- Minecraft
+- Mowzie's Mobs
+- Mutant Monsters
+- Mythic Mounts
+- Naturalist
+- Nether's Exoticism
+- Neutrino
+- nourished_end
+- Occultism
+- Oh The Biomes We've Gone
+- Oh The Biomes You'll Go
+- Ottercraft
+- Odd Organisms
+- PetRock
+- Productive Bees
+- Peculiar Primordials
+- Quark
+- Rats
+- Realmrpg Creep And Crop
+- Realmrpg Dragon Wyrms
+- Realmrpg Imps And Demons
+- Realmrpg Pots And Mimics
+- Realmrpg Sea Dwellers
+- Restored Earth
+- Rainbow Reef
+- Savage & Ravage
+- sculk_worm snuffles
+- Snuffles
+- Snuffles (Fabric)
+- Sons Of Sins
+- Species
+- Sprout
+- Stalwart Dungeons
+- Steve's Vanilla
+- Straw Golem
+- Sully's Mod
+- TerraFirmaCraft
+- The Aether
+- The Graveyard
+- The Man From The Fog
+- The Outer End
+- The Undergarden
+- TWM (The Wild Mod)
+- The Dawn Era (DISCONTINUED)
+- Undead Unleashed!
+- Untamed Wilds
+- Unusual Prehistory
+- Unvoted & Shelved
+- Useless Reptile
+- Vampirism
+- Wesley's Roguelike Dungeons
+- Whisperwoods
+- WilderWild
+- YDM's Allay
+- YDM's Glare
+- YDM's Red Panda
+
+## Hellim's Xaero's Maps Mob Icons
+
+[Hellim's Xaero's Maps Mob Icons](https://modrinth.com/resourcepack/hellims-xaeros-maps-mob-icons). It also has icons for 11 creatures of this pack: Deeper and Darker's angler fish and sludge, eight Golem Overhaul golems and the ribbit. The pack higher in the resource pack list is shown.
+
+- Ad Astra
+- Adventurez
+- Alex's Caves
+- Alex's Mobs
+- Acuaculture 2
+- Aquamirae
+- Ars Nouveau
+- Artifacts
+- Better Animals Plus
+- BetterEND
+- BetterNETHER
+- Bewitchment
+- Biome Makeover
+- Blue Skies
+- Bosses of Mass Destruction
+- Born in Chaos
+- Capybara Mod
+- Cataclysm
+- Creatures of the Jungle
+- Creatures of the Snow
+- Creeper Overhaul
+- Critters n' Crawlers
+- Deeper and Darker
+- Duckling
+- Earth
+- Enderman Overhaul
+- Forbidden Arcanus
+- Friends and Foes
+- Frostiful
+- Galosphere
+- Golem Overhaul
+- Iron's Spells n SpellBooks
+- Knight Quest
+- Legendary Creatures
+- Let's Do Vinery
+- LUMINOUS: NETHER
+- LUMINOUS: OVERWORLD
+- Naturalist
+- Quark
+- Ribbits
+- Royal Variants
+- Savage and Ravage
+- Tide
+- The Graveyard
+- The Twilight Forest
+- Vanilla Backport: Chase the Skies, The Garden Awakens
+- Whisper Woods
